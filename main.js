@@ -396,7 +396,7 @@ TipythonComponent.ɵcmp = _angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵdefine
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__(/*! /Users/MariKurata/Desktop/portfolio-2021/portfolio2021visualstudio/portfolioV4/src/main.ts */"zUnb");
+module.exports = __webpack_require__(/*! /Users/MariKurata/Desktop/portfolioV6/portfolio-source/portfolioV4/src/main.ts */"zUnb");
 
 
 /***/ }),
@@ -1631,12 +1631,15 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @angular/core */ "fXoL");
 
 class FooterComponent {
-    constructor() { }
+    constructor() {
+        // Get the current four-digit year
+        this.currentYear = new Date().getFullYear();
+    }
     ngOnInit() {
     }
 }
 FooterComponent.ɵfac = function FooterComponent_Factory(t) { return new (t || FooterComponent)(); };
-FooterComponent.ɵcmp = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineComponent"]({ type: FooterComponent, selectors: [["app-footer"]], decls: 11, vars: 0, consts: [[1, "footer-divider", "bottom-margin-md"], [1, "container", "flex-row-between-center", "bottom-padding-md"], [1, "social-media", "flex-row-between-center"], ["href", "https://www.linkedin.com/in/mari-kurata", "target", "_blank", 1, "social-icon"], ["src", "../../assets/images/icons/linkedin.svg", "alt", "linkedin", 1, "image-contain"], ["href", "https://www.behance.net/marikimikurata", "target", "_blank", 1, "social-icon"], ["src", "../../assets/images/icons/behane.svg", "alt", "behance", 1, "image-contain"], ["href", "mailto:marikimi.kuratahdz@gmail.com", 1, "social-icon"], ["src", "../../assets/images/icons/email.svg", "alt", "email", 1, "image-contain"], [1, "body_text_sm"]], template: function FooterComponent_Template(rf, ctx) { if (rf & 1) {
+FooterComponent.ɵcmp = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineComponent"]({ type: FooterComponent, selectors: [["app-footer"]], decls: 11, vars: 1, consts: [[1, "footer-divider", "bottom-margin-md"], [1, "container", "flex-row-between-center", "bottom-padding-md"], [1, "social-media", "flex-row-between-center"], ["href", "https://www.linkedin.com/in/mari-kurata", "target", "_blank", 1, "social-icon"], ["src", "../../assets/images/icons/linkedin.svg", "alt", "linkedin", 1, "image-contain"], ["href", "https://www.behance.net/marikimikurata", "target", "_blank", 1, "social-icon"], ["src", "../../assets/images/icons/behane.svg", "alt", "behance", 1, "image-contain"], ["href", "mailto:marikimi.kuratahdz@gmail.com", 1, "social-icon"], ["src", "../../assets/images/icons/email.svg", "alt", "email", 1, "image-contain"], [1, "body_text_sm"]], template: function FooterComponent_Template(rf, ctx) { if (rf & 1) {
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](0, "hr", 0);
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "div", 1);
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](2, "div", 2);
@@ -1651,9 +1654,12 @@ FooterComponent.ɵcmp = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineCo
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](9, "p", 9);
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](10, "Mari Kimi Kurata , \u00A92026 ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](10);
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+    } if (rf & 2) {
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](10);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"]("Mari Kimi Kurata , \u00A9", ctx.currentYear, " >.<");
     } }, styles: [".footer-divider[_ngcontent-%COMP%] {\n  height: 4px;\n  background-color: var(--color-black);\n}\n\n.social-icon[_ngcontent-%COMP%] {\n  width: 40px;\n  margin-right: 40px;\n}\n/*# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIi4uLy4uLy4uL2Zvb3Rlci5jb21wb25lbnQuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtFQUNJLFdBQUE7RUFDQSxvQ0FBQTtBQUNKOztBQUNBO0VBQ0ksV0FBQTtFQUNBLGtCQUFBO0FBRUoiLCJmaWxlIjoiZm9vdGVyLmNvbXBvbmVudC5zY3NzIiwic291cmNlc0NvbnRlbnQiOlsiLmZvb3Rlci1kaXZpZGVye1xuICAgIGhlaWdodDogNHB4O1xuICAgIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWNvbG9yLWJsYWNrKTtcbn1cbi5zb2NpYWwtaWNvbntcbiAgICB3aWR0aDogNDBweDtcbiAgICBtYXJnaW4tcmlnaHQ6IDQwcHg7XG59Il19 */"] });
 
 

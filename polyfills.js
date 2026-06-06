@@ -7,7 +7,7 @@
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__(/*! /Users/MariKurata/Desktop/portfolio-2021/portfolio2021visualstudio/portfolioV4/src/polyfills.ts */"hN/g");
+module.exports = __webpack_require__(/*! /Users/MariKurata/Desktop/portfolioV6/portfolio-source/portfolioV4/src/polyfills.ts */"hN/g");
 
 
 /***/ }),
